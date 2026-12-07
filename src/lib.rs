@@ -94,7 +94,6 @@ mod tests {
     }
 }
 
-
 #[cfg(test)]
 mod snowflake_extra_tests {
     use super::*;
