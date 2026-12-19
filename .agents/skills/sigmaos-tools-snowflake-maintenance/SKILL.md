@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-snowflake-maintenance
-description: Maintain SigmaOS-tools-snowflake (system): tools snowflake component
+description: "Maintain SigmaOS-tools-snowflake (system): tools snowflake component"
 ---
 
 # SigmaOS-tools-snowflake Maintenance & Parity Skill
