@@ -3,7 +3,7 @@ name = "SigmaOS-tools-snowflake"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools snowflake component"
+description = "Snowflake Virtual Warehouse Router & Credit Calculator for SigmaOS"
 upstream = []
 
 [contract]
