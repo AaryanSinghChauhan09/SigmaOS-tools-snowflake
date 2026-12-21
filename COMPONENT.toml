@@ -7,7 +7,7 @@ description = "Snowflake Virtual Warehouse Router & Credit Calculator for SigmaO
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-snowflake"]
 depends_on = []
 
 [maturity]
