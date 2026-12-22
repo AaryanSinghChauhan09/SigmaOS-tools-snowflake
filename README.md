@@ -1,6 +1,6 @@
 # SigmaOS-tools-snowflake
 
-- **Description:** tools snowflake component
+- **Description:** Snowflake Virtual Warehouse Router & Credit Calculator for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~254 non-empty LOC
 - **Tests:** `tests/` present
