@@ -4,7 +4,7 @@ tools snowflake component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-snowflake`
 - **Maturity:** Implemented
 - **Language:** rust
 
